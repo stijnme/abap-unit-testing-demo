@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_CUSTOMER</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Unit testing demo</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+    <WITH_UNIT_TESTS>X</WITH_UNIT_TESTS>
+   </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_BOOKING_HISTORY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns all previous bookings</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>CHECK_NEW_CUSTOMER</CMPNAME>
+     <SCONAME>ZCX_MISSING_FIELD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Error</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>CONSTRUCTOR</CMPNAME>
+     <SCONAME>ZCX_MISSING_FIELD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Error</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EXISTING_CUSTOMER</CMPNAME>
+     <SCONAME>ZCX_MISSING_FIELD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Error</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>
